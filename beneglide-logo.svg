@@ -11,6 +11,6 @@
     <circle cx="18" cy="20" r="1.5" fill="#14b8a6"/>
   </g>
 
-  <!-- BeneBridge text in modern font -->
-  <text x="42" y="38" font-family="system-ui, -apple-system, 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1a2e4a" letter-spacing="-0.5">BeneBridge</text>
+  <!-- BeneGlide text in modern font -->
+  <text x="42" y="38" font-family="system-ui, -apple-system, 'Inter', 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#1a2e4a" letter-spacing="-0.5">BeneGlide</text>
 </svg>

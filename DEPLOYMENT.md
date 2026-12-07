@@ -1,6 +1,6 @@
-# 🚀 BeneBridge Website Deployment Guide
+# 🚀 BeneGlide Website Deployment Guide
 
-Your website is ready! Here are several ways to deploy it to **benebridge.io**.
+Your website is ready! Here are several ways to deploy it to **beneglide.com**.
 
 ---
 
@@ -8,7 +8,7 @@ Your website is ready! Here are several ways to deploy it to **benebridge.io**.
 
 You have a complete, production-ready static website:
 - ✅ `index.html` - Main landing page
-- ✅ `style.css` - Professional styling with BeneBridge branding
+- ✅ `style.css` - Professional styling with BeneGlide branding
 - ✅ `script.js` - Interactive features and animations
 
 **No backend required** - this is a static site that can be deployed anywhere.
@@ -32,13 +32,13 @@ You have a complete, production-ready static website:
 
 2. **Deploy via Drag & Drop**
    - Click "Add new site" → "Deploy manually"
-   - Drag the entire `benebridge-website` folder onto the page
+   - Drag the entire `beneglide-website` folder onto the page
    - Wait 30 seconds - your site is live!
 
-3. **Connect Your Domain (benebridge.io)**
+3. **Connect Your Domain (beneglide.com)**
    - Click "Domain settings"
    - Click "Add custom domain"
-   - Enter: `benebridge.io`
+   - Enter: `beneglide.com`
    - Netlify will give you DNS records to add
 
 4. **Update Namecheap DNS**
@@ -78,7 +78,7 @@ Very similar to Netlify, also free and excellent.
 
 3. **Connect Domain**
    - Go to project settings → "Domains"
-   - Add `benebridge.io`
+   - Add `beneglide.com`
    - Follow DNS instructions (similar to Netlify)
 
 **Total Time:** 15 minutes
@@ -94,14 +94,14 @@ Very similar to Netlify, also free and excellent.
 
 1. **Create GitHub Repository**
    ```bash
-   cd "/Users/danallen/Library/Mobile Documents/com~apple~CloudDocs/MCA_Bridge/benebridge-website"
+   cd "/Users/danallen/Library/Mobile Documents/com~apple~CloudDocs/MCA_Bridge/beneglide-website"
    git init
    git add .
-   git commit -m "Initial BeneBridge website"
+   git commit -m "Initial BeneGlide website"
    ```
 
 2. **Push to GitHub**
-   - Create repo at github.com/benebridge/website
+   - Create repo at github.com/beneglide/website
    - Follow GitHub's push instructions
 
 3. **Enable GitHub Pages**
@@ -111,15 +111,15 @@ Very similar to Netlify, also free and excellent.
    - Click "Save"
 
 4. **Connect Custom Domain**
-   - Add `benebridge.io` in Pages settings
-   - Create file `CNAME` in your repo with content: `benebridge.io`
+   - Add `beneglide.com` in Pages settings
+   - Create file `CNAME` in your repo with content: `beneglide.com`
    - Update Namecheap DNS:
      ```
      A Record: @  →  185.199.108.153
      A Record: @  →  185.199.109.153
      A Record: @  →  185.199.110.153
      A Record: @  →  185.199.111.153
-     CNAME: www  →  benebridge.github.io
+     CNAME: www  →  beneglide.github.io
      ```
 
 **Total Time:** 20 minutes
@@ -133,7 +133,7 @@ Very similar to Netlify, also free and excellent.
 
 ### Quick Steps:
 
-1. Create S3 bucket named `benebridge.io`
+1. Create S3 bucket named `beneglide.com`
 2. Upload all website files
 3. Enable "Static website hosting"
 4. Create CloudFront distribution
@@ -153,13 +153,13 @@ If you have your own server or VPS:
 
 ```bash
 # Upload files to server
-scp -r benebridge-website/* user@yourserver:/var/www/benebridge.io/
+scp -r beneglide-website/* user@yourserver:/var/www/beneglide.com/
 
 # Nginx config
 server {
     listen 80;
-    server_name benebridge.io www.benebridge.io;
-    root /var/www/benebridge.io;
+    server_name beneglide.com www.beneglide.com;
+    root /var/www/beneglide.com;
     index index.html;
 
     location / {
@@ -168,7 +168,7 @@ server {
 }
 
 # Enable HTTPS with Let's Encrypt
-sudo certbot --nginx -d benebridge.io -d www.benebridge.io
+sudo certbot --nginx -d beneglide.com -d www.beneglide.com
 ```
 
 ---
@@ -223,8 +223,8 @@ Once you have a logo:
    ```html
    <!-- Replace emoji with image -->
    <div class="logo">
-       <img src="logo.svg" alt="BeneBridge" class="logo-icon">
-       <span class="logo-text">BeneBridge</span>
+       <img src="logo.svg" alt="BeneGlide" class="logo-icon">
+       <span class="logo-text">BeneGlide</span>
    </div>
 
    <!-- Update favicon -->
@@ -271,7 +271,7 @@ Once you have a logo:
 
 Before going live, verify:
 
-- [ ] Domain benebridge.io purchased and DNS configured
+- [ ] Domain beneglide.com purchased and DNS configured
 - [ ] Website files uploaded and deployed
 - [ ] HTTPS enabled (SSL certificate)
 - [ ] Contact form connected to email service
@@ -306,7 +306,7 @@ Your website already has:
    <?xml version="1.0" encoding="UTF-8"?>
    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
      <url>
-       <loc>https://benebridge.io/</loc>
+       <loc>https://beneglide.com/</loc>
        <priority>1.0</priority>
      </url>
    </urlset>

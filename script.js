@@ -136,6 +136,6 @@ pricingCards.forEach(card => {
 // ====================================
 // Console Welcome Message
 // ====================================
-console.log('%c🌉 BeneBridge', 'font-size: 24px; font-weight: bold; color: #1a4d7a;');
+console.log('%c🕊️ BeneGlide', 'font-size: 24px; font-weight: bold; color: #1a4d7a;');
 console.log('%cVerified Beneficiary Transfers', 'font-size: 14px; color: #14b8a6;');
 console.log('%cInterested in joining our team or partnership? Email dan@benebridge.io', 'font-size: 12px; color: #6c757d;');

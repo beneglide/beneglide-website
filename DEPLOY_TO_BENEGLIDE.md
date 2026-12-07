@@ -1,4 +1,4 @@
-# 🚀 Deploy BeneBridge Website to benebridge.io
+# 🚀 Deploy BeneGlide Website to beneglide.com
 
 ## Quick Start (15 minutes total)
 
@@ -10,7 +10,7 @@
 
 2. **Deploy Your Site**
    - Click "Add new site" → "Deploy manually"
-   - **Drag and drop** the entire `benebridge-website` folder onto the page
+   - **Drag and drop** the entire `beneglide-website` folder onto the page
    - Wait 30 seconds - your site is now live at a random URL like `quirky-curie-a1b2c3.netlify.app`
 
 3. **Test Your Site**
@@ -24,12 +24,12 @@
 1. **Add Custom Domain in Netlify**
    - In your Netlify site dashboard, click "Domain settings"
    - Click "Add custom domain"
-   - Enter: `benebridge.io`
+   - Enter: `beneglide.com`
    - Click "Verify" (Netlify will say you need to configure DNS)
 
 2. **Configure Namecheap DNS**
    - Login to https://www.namecheap.com
-   - Go to Domain List → Click "Manage" next to benebridge.io
+   - Go to Domain List → Click "Manage" next to beneglide.com
    - Click "Advanced DNS" tab
    - Delete any existing A Records or CNAME Records
    - Add these new records:
@@ -51,7 +51,7 @@
 3. **Wait for DNS Propagation**
    - Usually takes 5-30 minutes
    - Can take up to 24 hours in rare cases
-   - Check status at: https://www.whatsmydns.net/#A/benebridge.io
+   - Check status at: https://www.whatsmydns.net/#A/beneglide.com
 
 4. **Enable HTTPS (Automatic)**
    - Once DNS propagates, Netlify automatically provisions SSL certificate
@@ -60,7 +60,7 @@
 
 ### Step 3: Configure www Redirect
 
-In Netlify, both `benebridge.io` and `www.benebridge.io` will work automatically.
+In Netlify, both `beneglide.com` and `www.beneglide.com` will work automatically.
 
 ---
 
@@ -72,21 +72,21 @@ If you want to make future updates easier:
 
 1. **Initialize Git**
    ```bash
-   cd "/Users/danallen/Library/Mobile Documents/com~apple~CloudDocs/MCA_Bridge/benebridge-website"
+   cd "/Users/danallen/Library/Mobile Documents/com~apple~CloudDocs/MCA_Bridge/beneglide-website"
    git init
    git add .
-   git commit -m "Initial BeneBridge website"
+   git commit -m "Initial BeneGlide website"
    ```
 
 2. **Create GitHub Repo**
    - Go to https://github.com/new
-   - Repository name: `benebridge-website`
+   - Repository name: `beneglide-website`
    - Make it Private (unless you want it public)
    - Click "Create repository"
 
 3. **Push to GitHub**
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/benebridge-website.git
+   git remote add origin https://github.com/YOUR_USERNAME/beneglide-website.git
    git branch -M main
    git push -u origin main
    ```
@@ -97,7 +97,7 @@ If you want to make future updates easier:
    - In Netlify, click "Add new site" → "Import an existing project"
    - Choose "GitHub"
    - Authorize Netlify
-   - Select your `benebridge-website` repository
+   - Select your `beneglide-website` repository
 
 2. **Configure Build Settings**
    - Build command: (leave empty - it's a static site)
@@ -161,7 +161,7 @@ Update the form to use `mailto:` (works but creates worse UX):
 
 1. **Create Google Analytics Account**
    - Go to https://analytics.google.com
-   - Create property for "benebridge.io"
+   - Create property for "beneglide.com"
    - Get your Measurement ID (looks like G-XXXXXXXXXX)
 
 2. **Add to Your Site**
@@ -185,8 +185,8 @@ Update the form to use `mailto:` (works but creates worse UX):
 
 Once your site is live:
 
-- [ ] Visit https://benebridge.io and verify it loads
-- [ ] Check https://www.benebridge.io works (should redirect)
+- [ ] Visit https://beneglide.com and verify it loads
+- [ ] Check https://www.beneglide.com works (should redirect)
 - [ ] Verify HTTPS (green lock icon)
 - [ ] Test on mobile device
 - [ ] Submit contact form to test email delivery
@@ -202,7 +202,7 @@ Once your site is live:
 
 **Site not loading after DNS change:**
 - Wait longer (DNS can take 24 hours)
-- Check https://www.whatsmydns.net/#A/benebridge.io
+- Check https://www.whatsmydns.net/#A/beneglide.com
 - Clear browser cache (Cmd+Shift+R on Mac)
 
 **HTTPS not working:**
