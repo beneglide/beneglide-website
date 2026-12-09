@@ -31,8 +31,8 @@
     --space-sm: 1rem;
     --space-md: 1.5rem;
     --space-lg: 2.5rem;
-    --space-xl: 4rem;
-    --space-2xl: 6rem;
+    --space-xl: 3rem;
+    --space-2xl: 4.5rem;
 
     /* Shadows - Subtle like Ribbon */
     --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
@@ -43,6 +43,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 150px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -116,7 +117,7 @@ body {
    HERO SECTION - Ribbon Style
    ======================================== */
 .hero {
-    padding: var(--space-2xl) 0;
+    padding: var(--space-lg) 0 var(--space-2xl);
     text-align: center;
     background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
 }
@@ -167,6 +168,14 @@ body {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+}
+
+.hero-tagline {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--color-accent);
+    letter-spacing: 0.01em;
+    margin: 0 0 var(--space-sm);
 }
 
 .hero-subheadline {
@@ -433,6 +442,138 @@ body {
     font-size: 0.9375rem;
     color: var(--color-text-secondary);
     line-height: 1.6;
+}
+
+/* Benefits row - four equal items, never wraps unevenly */
+.benefits-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.benefit-item {
+    text-align: center;
+    padding: 0 1.75rem;
+    border-left: 1px solid var(--color-border);
+}
+
+.benefit-item:first-child {
+    border-left: none;
+}
+
+@media (max-width: 760px) {
+    .benefits-row {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: var(--space-lg);
+    }
+    .benefit-item {
+        border-left: none;
+        padding: 0 0.75rem;
+    }
+}
+
+/* Alternating feature rows (text + screenshot) */
+.feature-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+    padding: var(--space-xl) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.feature-row:last-child {
+    border-bottom: none;
+}
+
+.feature-row-reverse .feature-row-text {
+    order: 2;
+}
+
+.feature-row-reverse .feature-row-visual {
+    order: 1;
+}
+
+.feature-row-eyebrow {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-accent);
+    margin-bottom: 0.5rem;
+}
+
+.feature-row-text h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+}
+
+.feature-row-text p {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: var(--color-text-secondary);
+}
+
+.feature-row-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.feature-row-visual {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 900px) {
+    .feature-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    .feature-row-reverse .feature-row-text,
+    .feature-row-reverse .feature-row-visual {
+        order: unset;
+    }
+}
+
+/* Story section: photo beside text on desktop, stacked on mobile */
+.story-grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: var(--space-xl);
+    align-items: start;
+}
+
+.story-grid img {
+    position: static;
+}
+
+@media (max-width: 760px) {
+    .story-grid {
+        grid-template-columns: 1fr;
+    }
+    .story-grid img {
+        position: static;
+        max-width: 320px;
+        margin: 0 auto;
+    }
 }
 
 /* ========================================
@@ -992,6 +1133,24 @@ body {
 }
 
 /* Mobile - Small screens */
+@media (max-width: 960px) {
+    .nav-logo img {
+        height: 90px;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .nav-cta {
+        padding: 0.5rem 0.9rem !important;
+    }
+}
+
 @media (max-width: 768px) {
     /* Navigation */
     .nav {

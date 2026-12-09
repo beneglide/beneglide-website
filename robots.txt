@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beneglide.com/sitemap.xml
